@@ -1,0 +1,16 @@
+[book]
+authors         = ["立心"]
+language        = "zh"
+src             = "src"
+title           = "生存思辨"
+
+[output.html]
+additional-css  = ["./src/assets/css/style.css"]
+additional-js   = ["./src/assets/js/hotfix1.js"]
+mathjax-support = true
+
+[output.pdf]
+print-background    = true
+
+[output.html.print]
+enable              = true
